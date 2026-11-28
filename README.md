@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://www.npmjs.com/package/dsh-connectors"><img src="https://img.shields.io/npm/v/dsh-connectors?color=34d399&label=npm" alt="npm version"></a>
   <a href="https://www.npmjs.com/package/dsh-connectors"><img src="https://img.shields.io/npm/dm/dsh-connectors?color=34d399" alt="npm downloads"></a>
+  <a href="https://joblessjoe.com/dsh-connectors"><img src="https://img.shields.io/badge/website-joblessjoe.com-34d399" alt="project page on joblessjoe.com"></a>
   <img src="https://img.shields.io/badge/MCP-OAuth%202.1%20%2B%20PKCE-34d399" alt="MCP OAuth 2.1 with PKCE">
   <a href="LICENSE"><img src="https://img.shields.io/github/license/JoblessJoe/dsh-connectors?color=34d399" alt="MIT license"></a>
   <a href="https://github.com/awesome-dsh-plugin/awesome-dsh-plugin"><img src="https://img.shields.io/badge/awesome-dsh--plugin-fc60a8" alt="awesome-dsh-plugin"></a>
