@@ -8,9 +8,11 @@
 // plugin through slots; nothing in dsh is patched.
 import type { Context as ClientContext } from '@deepseek-ai/cordis'
 import { registerConnectorsUi } from './register.tsx'
+import { registerUpdateNotice } from 'dsh-update-kit'
 
-export const inject = ['slots', 'locale']
+export const inject = ['slots', 'locale', 'remote', 'remote:pluginManager']
 
 export function apply(ctx: ClientContext): void {
+  ctx.effect(() => registerUpdateNotice(ctx, 'dsh-connectors'), 'dsh-connectors: update notice')
   registerConnectorsUi(ctx)
 }
