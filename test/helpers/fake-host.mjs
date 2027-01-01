@@ -21,6 +21,7 @@ export function fakeHost() {
       async modifyRecord(k, fn) { const next = await fn(records.get(k)); if (next) records.set(k, next); return next },
       async deleteRecord(k) { records.delete(k) },
     },
+    inject() {}, // update-kit's restart route binds to the connection service; not under test here
     effect(fn) { const d = fn(); if (typeof d === 'function') disposers.push(d) },
   }
   const dir = mkdtempSync(join(tmpdir(), 'dshc-'))
