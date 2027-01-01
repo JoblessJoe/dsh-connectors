@@ -102,7 +102,19 @@ npm install
 npm test        # builds lib/, then runs end-to-end tests against a real MCP server (stdio + HTTP)
 ```
 
-`node scripts/build.mjs` alone emits `lib/index.js` (host) and `lib/client.js` (web).
+`node scripts/build.mjs` alone emits `lib/index.js` (host) and `lib/client.js` (web). `lib/` is committed build output: rebuild it whenever `src/` changes.
+
+### Layout
+
+```text
+src/index.ts      host entry (thin): apply, name, inject, parseImport
+src/host/         plugin wiring, API + callback routes, operations, ConnectorHub
+src/connector/    one live MCP server: transport, tool publishing, reconnect
+src/auth/         credential records, OAuth provider, sign-in desk
+src/store/        server spec, validation, JSON file store, Claude Desktop import
+src/client/       web UI (index.tsx is thin): api, store, components/, registration
+test/             mirrors src/ (store/, connector/, auth/, host/) plus helpers/
+```
 
 ## Credits
 
